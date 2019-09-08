@@ -1,1 +1,1 @@
-See webf wiki on [https://iqdev.gitbook.io/webf/](GitBook)
+See webf wiki on [GitBook](https://iqdev.gitbook.io/webf/)
